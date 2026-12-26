@@ -4,3 +4,5 @@ coverage/
 *.log
 .env
 dist-bin/
+signal.json
+signals.csv

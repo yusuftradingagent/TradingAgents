@@ -19,8 +19,8 @@ child.on("close", code => {
     trade: !!(m && m[1].toUpperCase() !== "HOLD" && parseFloat(m[2]) >= 0.75),
     slPoints: 50,
     tpPoints: 100,
-    riskUsd: 5,
-    volumeLots: 0.01
+    riskUsd: 50,
+    volumeLots: 0.1
   };
   writeFileSync("signal.json", JSON.stringify(rec, null, 2));
   if (!existsSync("signals.csv")) appendFileSync("signals.csv", "time,symbol,signal,confidence,trade,reason\n");

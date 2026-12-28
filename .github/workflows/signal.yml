@@ -1,0 +1,54 @@
+name: NAS100 Signal
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 13 * * 1-5"
+    - cron: "0 16 * * 1-5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nas100-signal
+  cancel-in-progress: false
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install
+      - run: npm run build
+      - name: Create TradingAgents config
+        run: |
+          mkdir -p ~/.tauric/tradingagents
+          cat > ~/.tauric/tradingagents/config.json <<'JSON'
+          {
+            "model": "openrouter/openrouter/free",
+            "reasoning": "low",
+            "providers": { "openrouter": { "contextWindow": 131072 } },
+            "sync": "off",
+            "autoUpdate": "off"
+          }
+          JSON
+      - name: Run signal
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TAURIC_API_KEY: ${{ secrets.TAURIC_API_KEY }}
+          TRADINGAGENTS_MODEL: openrouter/openrouter/free
+          TRADINGAGENTS_SYNC: "off"
+          TRADINGAGENTS_NO_UPDATE_CHECK: "1"
+        run: node signal.mjs
+      - name: Commit signal
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f signal.json signals.csv
+          git diff --cached --quiet || git commit -m "Update NAS100 signal"
+          git push

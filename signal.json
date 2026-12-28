@@ -1,0 +1,13 @@
+{
+  "symbol": "NAS100",
+  "proxy": "QQQ",
+  "signal": "HOLD",
+  "confidence": 0.55,
+  "reason": "Mixed signals: MACD bullish, positive trade news, but overbought stochastic and resistance near upper Bollinger band.",
+  "time": "2026-12-28T12:28:38.296Z",
+  "trade": false,
+  "slPoints": 50,
+  "tpPoints": 100,
+  "riskUsd": 50,
+  "volumeLots": 0.1
+}

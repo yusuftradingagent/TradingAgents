@@ -27,7 +27,7 @@ jobs:
           mkdir -p ~/.tauric/tradingagents
           cat > ~/.tauric/tradingagents/config.json <<'JSON'
           {
-            "model": "openrouter/openrouter/free",
+            "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
             "reasoning": "low",
             "providers": { "openrouter": { "contextWindow": 131072 } },
             "sync": "off",
@@ -38,7 +38,7 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           TAURIC_API_KEY: ${{ secrets.TAURIC_API_KEY }}
-          TRADINGAGENTS_MODEL: openrouter/openrouter/free
+          TRADINGAGENTS_MODEL: openrouter/nvidia/nemotron-3.5-lightning:free
           TRADINGAGENTS_SYNC: "off"
           TRADINGAGENTS_NO_UPDATE_CHECK: "1"
         run: node signal.mjs

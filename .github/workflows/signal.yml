@@ -1,16 +1,13 @@
-name: NAS100 Signal
+name: BTCUSD Signal
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "7 13 * * 1-5"
-    - cron: "7 16 * * 1-5"
 
 permissions:
   contents: write
 
 concurrency:
-  group: nas100-signal
+  group: btcusd-signal
   cancel-in-progress: false
 
 jobs:
@@ -50,5 +47,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -f signal.json signals.csv
-          git diff --cached --quiet || git commit -m "Update NAS100 signal"
+          git diff --cached --quiet || git commit -m "Update BTCUSD signal"
           git push

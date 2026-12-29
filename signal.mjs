@@ -17,9 +17,9 @@ child.on("close", code => {
     reason: m ? m[3].trim() : "parse failed",
     time: new Date().toISOString(),
     trade: !!(m && m[1].toUpperCase() !== "HOLD" && parseFloat(m[2]) >= 0.75),
-    slPoints: 50,
-    tpPoints: 100,
-    riskUsd: 50,
+    slPoints: 300,
+    tpPoints: 600,
+    riskUsd: 3,
     volumeLots: 0.01
   };
   writeFileSync("signal.json", JSON.stringify(rec, null, 2));

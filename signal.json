@@ -1,13 +1,13 @@
 {
-  "symbol": "NAS100",
-  "proxy": "QQQ",
+  "symbol": "BTCUSD",
+  "proxy": "BTCUSD",
   "signal": "HOLD",
   "confidence": 0.6,
-  "reason": "Price above SMA50, below SMA200; RSI neutral; mixed Eisman/geopolitical sentiment suggests limited short-term move.",
-  "time": "2026-12-29T14:03:13.050Z",
+  "reason": "Near intraday lows with negative momentum; RSI neutral, no reversal signal; flat bias.",
+  "time": "2026-12-29T15:29:10.825Z",
   "trade": false,
   "slPoints": 50,
   "tpPoints": 100,
   "riskUsd": 50,
-  "volumeLots": 0.1
+  "volumeLots": 0.01
 }

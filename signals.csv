@@ -6,3 +6,4 @@ time,symbol,signal,confidence,trade,reason
 2026-12-29T14:03:13.050Z,NAS100,HOLD,0.6,false,"Price above SMA50, below SMA200; RSI neutral; mixed Eisman/geopolitical sentiment suggests limited short-term move."
 2026-12-29T15:29:10.825Z,BTCUSD,HOLD,0.6,false,"Near intraday lows with negative momentum; RSI neutral, no reversal signal; flat bias."
 2026-12-29T15:47:40.840Z,BTCUSD,SELL,0.7,false,"price below EMA20, negative MACD, RSI declining**"
+2026-12-30T07:07:35.498Z,BTCUSD,HOLD,0.5,false,"Price near day high but 24h negative; bearish news, thin holiday tape, no clear 6-hour catalyst."

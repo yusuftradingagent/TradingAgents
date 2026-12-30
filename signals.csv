@@ -7,3 +7,4 @@ time,symbol,signal,confidence,trade,reason
 2026-12-29T15:29:10.825Z,BTCUSD,HOLD,0.6,false,"Near intraday lows with negative momentum; RSI neutral, no reversal signal; flat bias."
 2026-12-29T15:47:40.840Z,BTCUSD,SELL,0.7,false,"price below EMA20, negative MACD, RSI declining**"
 2026-12-30T07:07:35.498Z,BTCUSD,HOLD,0.5,false,"Price near day high but 24h negative; bearish news, thin holiday tape, no clear 6-hour catalyst."
+2026-12-30T13:07:53.102Z,BTCUSD,HOLD,0.55,false,"Up ~1% intraday, above 20-day SMA, RSI neutral ~40; but month down ~19.5%, 4-session drift lower, volatility compressing, no catalyst."

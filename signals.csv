@@ -10,3 +10,4 @@ time,symbol,signal,confidence,trade,reason
 2026-12-30T13:07:53.102Z,BTCUSD,HOLD,0.55,false,"Up ~1% intraday, above 20-day SMA, RSI neutral ~40; but month down ~19.5%, 4-session drift lower, volatility compressing, no catalyst."
 2026-12-31T07:07:59.677Z,BTCUSD,BUY,0.55,false,"BTC is above the prior close and near its 24h high on positive momentum; short-term noise limits conviction."
 2026-12-31T13:06:53.505Z,BTCUSD,BUY,0.6,false,"strong momentum above $50k but extended near intraday high; modest long bias."
+2026-12-31T18:04:36.374Z,BTCUSD,HOLD,0.52,false,"Neutral RSI ~50, MACD above signal but below zero, no fresh news; price mid-range, no edge."

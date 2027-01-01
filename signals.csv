@@ -14,3 +14,4 @@ time,symbol,signal,confidence,trade,reason
 2027-01-01T02:03:20.811Z,BTCUSD,HOLD,0.5,false,"Near 24h low and weekly support but below open; no news or intraday technicals—direction unclear."
 2027-01-01T07:07:48.686Z,BTCUSD,HOLD,0.6,false,"Intraday down 2.7% from open but flat vs prior close; no fresh news; range-bound near December support."
 2027-01-01T13:07:08.298Z,BTCUSD,HOLD,0.5,false,"Price flat near 20-day range top, below 50-day average, no news catalyst; range-bound intraday"
+2027-01-01T18:04:08.366Z,BTCUSD,HOLD,0.5,false,"Flat near $49.2k, mid-range, below rejected $50k resistance; thin holiday volume and bearish rate/ETF news."
